@@ -1,0 +1,28 @@
+.library-page{max-width:1320px;padding-bottom:40px}
+.library-layout{display:grid;grid-template-columns:minmax(230px,.85fr) minmax(0,1.5fr);align-items:start;gap:16px;margin-top:18px}
+.library-field{display:grid;gap:4px;color:#c8d4dc}
+.library-field select,.library-field input{width:100%;min-width:0;padding:7px 9px;border:1px solid #3c4d5b;border-radius:7px;background:#11151e;font:inherit;color:var(--text)}
+.library-note{color:var(--muted);margin:8px 0 11px}
+.library-documents{display:flex;flex-wrap:wrap;gap:8px;margin-block:8px 15px}
+.library-documents a,#official-reference a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+#official-reference{margin-top:14px}
+.library-search{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:10px}
+.coverage-units,.section-results{margin:13px 0 0;padding-inline-start:22px}
+.coverage-units li,.section-results li{margin-block:7px}
+.section-results a{color:#d9e9ed;overflow-wrap:anywhere}
+.section-results a:hover{color:var(--mint);text-decoration:underline}
+.section-results small{color:var(--muted);padding-inline-start:6px}
+.manual-document{margin:0;background:#0f1319;color:#e7eef0;font:1rem/1.7 system-ui,sans-serif;color-scheme:dark}
+.manual-header,.manual-footer{padding:12px max(18px,calc((100vw - 900px)/2));background:#19252c}
+.manual-header{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.manual-header a,.manual-document a{color:#8ee8ca;text-underline-offset:3px}
+.manual-header span{color:#b5c5cc;font-size:.85rem}
+.manual-body{box-sizing:border-box;width:min(100%,936px);padding:18px;margin:auto;overflow-wrap:anywhere}
+.manual-body :is([id],[name]){scroll-margin-top:85px}
+.manual-body pre{overflow:auto;border-radius:7px;border:1px solid #304651;background:#132129;padding:11px}
+.manual-body code,.manual-body pre{font-family:Consolas,monospace;font-size:.92rem}
+.manual-body th,.manual-body td{padding:5px 10px;border:1px solid #3b5358}
+.manual-body table{border-collapse:collapse;display:block;overflow:auto}
+.manual-body img{max-width:100%}
+.manual-body blockquote{border-inline-start:3px solid #528b7c;margin-inline:0;padding-inline-start:10px}
+@media(max-width:780px){.library-layout{grid-template-columns:1fr}.manual-header{padding-inline:14px}}

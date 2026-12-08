@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101218">
+  <title>المكتبة المرجعية | مسار كود</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="reference.css">
+  <script defer src="courses.js"></script>
+  <script defer src="reference-index.js"></script>
+  <script defer src="library.js"></script>
+</head>
+<body>
+  <a class="skip" href="#references">انتقل إلى المحتوى</a>
+  <header class="top codes-top">
+    <a class="brand" href="index.html"><span class="brand-icon" dir="ltr" aria-hidden="true">&lt;/&gt;</span><strong>مسار<span> كود</span></strong></a>
+    <nav aria-label="التنقل"><a href="index.html#catalog">المسارات</a><a href="codes.html">الأكواد</a></nav>
+  </header>
+  <main class="library-page" id="references">
+    <section class="codes-intro"><h1>المكتبة المرجعية</h1>
+      <p>ارجع إلى أمثلة المسار أو اقرأ المواصفات الرسمية المتوفرة داخل المنصة.</p>
+    </section>
+    <div class="library-layout">
+      <section class="code-panel" aria-labelledby="course-reference-title">
+        <h2 id="course-reference-title">تغطية المسار</h2>
+        <label class="library-field">اختر المسار<select id="reference-course"></select></label>
+        <p id="coverage-note" class="library-note" role="status"></p>
+        <a class="hero-projects" id="open-course" href="index.html#catalog">فتح دروس المسار</a>
+        <div id="official-reference"></div>
+        <ul id="coverage-units" class="coverage-units"></ul>
+      </section>
+      <section class="code-panel" aria-labelledby="manuals-title">
+        <h2 id="manuals-title">المواصفات والأدلة الرسمية</h2>
+        <p class="library-note">نسخ إنجليزية لمواصفات Go وRust وZig 0.15.2 ودليل Lua 5.4. يشمل دليل Lua مكتبته القياسية وواجهة C.</p>
+        <div class="library-documents" id="manual-cards"></div>
+        <div class="library-search">
+          <label class="library-field">الدليل<select id="document-filter"><option value="">كل الأدلة</option></select></label>
+          <label class="library-field">ابحث في عناوين الأقسام<input id="reference-search" type="search" placeholder="مثال: الجداول أو ownership"></label>
+        </div>
+        <p class="library-note" id="section-count" role="status"></p>
+        <ol id="section-results" class="section-results"></ol>
+        <button class="more" id="sections-more" hidden>عرض نتائج أخرى</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

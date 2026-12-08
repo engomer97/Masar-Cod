@@ -1,0 +1,19 @@
+.projects-page{max-width:1120px;padding-bottom:34px}
+.project-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-block:18px}
+.project-tabs button,.demo-button{background:#202833;border:1px solid #40515d;border-radius:8px;color:#e1ebe9;padding:7px 11px}
+.project-tabs button[aria-pressed=true],.demo-button:hover{color:var(--mint);background:#203530;border-color:#487669}
+.project-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.demo-guide p{color:var(--muted);margin-block:7px 13px}
+.demo-guide h3{font-size:1rem}
+.project-form{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-block:12px 9px}
+.project-form label{display:grid;gap:4px;flex:1 1 125px}
+.project-form input,.project-form select{width:100%;padding:7px 9px;background:#11171f;border:1px solid #46545d;border-radius:7px;color:var(--text);font:inherit}
+.project-demo-list{padding:0;list-style:none;margin-block:11px}
+.project-demo-list li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.project-demo-list label{display:flex;gap:8px;align-items:center}
+.project-demo-list input{accent-color:var(--mint)}
+.project-demo-list label:has(input:checked){color:#a9b7b9;text-decoration:line-through}
+.demo-summary{color:var(--mint);margin-block:10px}
+.demo-card{border:1px solid #40515d;border-radius:9px;padding:14px;margin-block:12px;background:#202833}
+.project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-block:10px}
+@media(max-width:760px){.project-layout{grid-template-columns:1fr}}
